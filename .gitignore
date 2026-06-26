@@ -1,0 +1,10 @@
+# Build artifact
+network
+network.exe
+
+# Generated predictions
+train_predictions.csv
+test_predictions.csv
+
+# Dataset files (too large for the repo — see data/README.md)
+data/*.csv
